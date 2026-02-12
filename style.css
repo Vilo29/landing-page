@@ -68,10 +68,11 @@ button {
     margin-top: 10px;
 }
 
-.moon-image {
+.first-section .content .image {
     width: 500px;
     height: 250px;
     object-fit: cover;
+    border-radius: 10px;
 }
 
 .first-section .content {
@@ -85,4 +86,10 @@ button {
 
 .hero-content {
     width: 475px;
+}
+
+.second-section .image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
 }
