@@ -184,3 +184,17 @@ body {
     border: 2px solid white;
     cursor: pointer;
 }
+
+/* <----- Footer Section -----> */
+
+footer {
+    background-color: #1f2937;
+}
+
+footer p {
+    font-size: 18px;
+    color: #e5e7eb;
+    text-align: center;
+    margin: 0;
+    padding: 40px 0;
+}
