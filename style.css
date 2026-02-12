@@ -88,8 +88,35 @@ button {
     width: 475px;
 }
 
+.second-section {
+    height: 390px;
+}
+
+.information-header {
+    text-align: center;
+    margin: 36px 0;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
 .second-section .image {
     width: 150px;
     height: 150px;
     object-fit: cover;
+    border-radius: 10px;
+}
+
+.information-container {
+    display: flex;
+    justify-content: center;
+}
+
+.information {
+    width: 200px;
+    text-align: center;
+}
+
+.information p {
+    margin: 0;
 }
