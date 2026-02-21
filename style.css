@@ -15,23 +15,40 @@ body {
 /* <----- First Section -----> */
 
 .first-section {
-    background-color: #1f2937;
+    background-color: #061E29;
     height: calc(602px - 52px);
+}
+
+.header img {
+    width: 50px;
+}
+
+.logo, .links, .hero-title, .hero-subtext {
+    color: #F3F4F4;
 }
 
 .logo {
     margin: 0;
     font-size: 24px;
-    color: #f9faf8;
 }
 
 .links, .hero-subtext {
     font-size: 18px;
-    color: #e5e7eb;
 }
 
 .links {
     text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 7px;
+    transition-duration: 0.2s;
+}
+
+.links:hover {
+    background-color: #F3F4F4;
+    border-radius: 7px;
+    border: none;
+    color: #061E29;
+    transition-duration: 0.5s;
 }
 
 .links-container {
@@ -50,7 +67,6 @@ body {
 
 .hero-title {
     font-size: 48px;
-    color: #f9faf8;
     font-weight: 900;
     margin: 0;
 }
@@ -59,49 +75,73 @@ body {
     margin: 0;
 }
 
-.first-section button {
-    background-color: #3882f6;
-    color: white;
+.content a {
+    background-color: #061E29;
     padding: 9px 30px;
     border-radius: 7px;
-    border: none;
     font-size: 18px;
     font-weight: bold;
     margin-top: 10px;
     cursor: pointer;
+    color: #F3F4F4;
+    border: 2px solid #F3F4F4;
+    transition-duration: 0.2s;
+    text-decoration: none;
+    display: inline-block;
 }
 
-.first-section .content .image {
-    width: 500px;
-    height: 250px;
+.content a:hover {
+    background-color: #F3F4F4;
+    color: #061E29;
+    border: 2px solid #F3F4F4;
+    transition-duration: 0.5s;
+}
+
+.content .image {
+    width: 325px;
+    height: 325px;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: 50%;
+    border: 2px solid #F3F4F4;
+    filter: grayscale(80%);
+    transition-duration: 0.5s;
+}
+
+.content .image:hover {
+    filter: grayscale(0);
+    transition-duration: 0.5s;
+    margin-top: -10px;
 }
 
 .first-section .content {
     display: flex;
     justify-content: center;
     height: 498px;
-    align-content: center;
     align-items: center;
-    gap: 75px;
+    gap: 10%;
 }
 
 .hero-content {
-    width: 475px;
+    width: 510px;
+}
+
+.information p {
+    vertical-align: middle;
 }
 
 /* <----- Second Section -----> */
 
 .second-section {
     height: 390px;
+    padding-top: 36px;
+    background-color: #F3F4F4;
 }
 
 .information-header {
     text-align: center;
-    margin: 36px 0;
+    margin: 0 0 36px 0;
     font-size: 36px;
-    color: #1f2937;
+    color: #061E29;
     font-weight: 900;
 }
 
@@ -115,6 +155,7 @@ body {
 .information-container {
     display: flex;
     justify-content: center;
+    gap: 85px;
 }
 
 .information {
@@ -124,12 +165,13 @@ body {
 
 .information p {
     margin: 0;
+    color: #061E29;
 }
 
 /* <----- Third Section -----> */
 
 .third-section {
-    background-color: #e5e7eb;
+    background-color: #061E29;
 }
 
 .quote-container {
@@ -140,7 +182,7 @@ body {
 
 .quote {
     font-size: 36px;
-    color: #1f2937;
+    color: #F3F4F4;
     font-weight: 300;
     width: 800px;
     font-style: italic;
@@ -154,16 +196,21 @@ body {
     margin: 0;
     align-self: center;
     padding: 0 0 100px 500px;
+    color: #F3F4F4;
 }
 
 /* <----- Fourth Section -----> */
 
+.fourth-section {
+    background-color: #F3F4F4;
+    padding: 100px 250px;
+}
+
 .fourth-section .container {
-    background-color: #3882f6;
-    color: white;
+    background-color: #061E29;
+    color: #F3F4F4;
     display: flex;
     justify-content: center;
-    margin: 100px 250px;
     border-radius: 7px;
     padding: 50px 0;
     gap: 150px;
@@ -175,25 +222,30 @@ body {
 }
 
 .fourth-section button {
-    background-color: #3882f6;
-    color: white;
+    background-color: #213448;
+    color: #F3F4F4;
     padding: 7px 35px;
     border-radius: 7px;
     font-size: 18px;
     font-weight: bold;
-    border: 2px solid white;
+    border: 2px solid #F3F4F4;
     cursor: pointer;
+}
+
+.fourth-section button:hover {
+    background-color: #F3F4F4;
+    color: #213448;
 }
 
 /* <----- Footer Section -----> */
 
 footer {
-    background-color: #1f2937;
+    background-color: #061E29;
 }
 
 footer p {
     font-size: 18px;
-    color: #e5e7eb;
+    color: #F3F4F4;
     text-align: center;
     margin: 0;
     padding: 40px 0;
