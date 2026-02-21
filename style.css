@@ -146,10 +146,20 @@ body {
 }
 
 .second-section .image {
-    width: 150px;
-    height: 150px;
+    width: 175px;
+    height: 175px;
     object-fit: cover;
     border-radius: 10px;
+    filter: grayscale(90%);
+    transition-duration: 0.5s;
+}
+
+.second-section .image:hover {
+    filter: grayscale(0);
+    transition-duration: 0.5s;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    box-shadow: 8px 8px 6px 3px rgba(0,0,0,0.1);
 }
 
 .information-container {
