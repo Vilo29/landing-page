@@ -235,8 +235,8 @@ body {
     margin: 0;
 }
 
-.fourth-section button {
-    background-color: #213448;
+.fourth-section a {
+    background-color: #061E29;
     color: #F3F4F4;
     padding: 7px 35px;
     border-radius: 7px;
@@ -244,11 +244,14 @@ body {
     font-weight: bold;
     border: 2px solid #F3F4F4;
     cursor: pointer;
+    transition-duration: 0.2s;
+    text-decoration: none;
 }
 
-.fourth-section button:hover {
+.fourth-section a:hover {
     background-color: #F3F4F4;
     color: #213448;
+    transition-duration: 0.5s;
 }
 
 /* <----- Footer Section -----> */
