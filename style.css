@@ -159,7 +159,7 @@ body {
     transition-duration: 0.5s;
     margin-top: -10px;
     margin-bottom: 10px;
-    box-shadow: 8px 8px 6px 3px rgba(0,0,0,0.1);
+    box-shadow: 0px 8px 6px 3px rgba(0,0,0,0.1);
 }
 
 .information-container {
