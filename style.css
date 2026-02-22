@@ -97,8 +97,8 @@ body {
 }
 
 .content .image {
-    width: 325px;
-    height: 325px;
+    width: 375px;
+    height: 375px;
     object-fit: cover;
     border-radius: 50%;
     border: 2px solid #F3F4F4;
@@ -117,7 +117,7 @@ body {
     justify-content: center;
     height: 90vh;
     align-items: center;
-    gap: 5%;
+    gap: 8%;
 }
 
 .hero-content {
@@ -131,14 +131,19 @@ body {
 /* <----- Second Section -----> */
 
 .second-section {
-    height: 390px;
-    padding-top: 36px;
     background-color: #F3F4F4;
+}
+
+.second-section-content {
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .information-header {
     text-align: center;
-    margin: 0 0 36px 0;
+    margin: 0 0 75px 0;
     font-size: 36px;
     color: #061E29;
     font-weight: 900;
