@@ -118,11 +118,11 @@ body {
     justify-content: center;
     height: 498px;
     align-items: center;
-    gap: 10%;
+    gap: 5%;
 }
 
 .hero-content {
-    width: 510px;
+    width: 590px;
 }
 
 .information p {
